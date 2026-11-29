@@ -2,6 +2,18 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [1.2.0](https://github.com/KristjanESPERANTO/MMM-Forum/compare/v1.1.2...v1.2.0) (2026-11-29)
+
+### Added
+
+* **config:** add module config schema ([06382d6](https://github.com/KristjanESPERANTO/MMM-Forum/commit/06382d601534390879b38ab99165ae9e4d7bdfdf))
+
+### Chores
+
+* simplify eslint config ([37b5f78](https://github.com/KristjanESPERANTO/MMM-Forum/commit/37b5f78d66533af32cf2ff2bc1be703efdfc1cea))
+* switch changelog config to mjs ([dd0aa10](https://github.com/KristjanESPERANTO/MMM-Forum/commit/dd0aa108b2989db47d13b08572bd6933c7f8b17f))
+* update devDependencies ([3d424b4](https://github.com/KristjanESPERANTO/MMM-Forum/commit/3d424b4349cfe85b52f4a2a8bd13d9f3e2354e85))
+
 ## [1.1.2](https://github.com/KristjanESPERANTO/MMM-Forum/compare/v1.1.1...v1.1.2) (2026-09-30)
 
 ### Fixed
