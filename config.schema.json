@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": ["username", "password"],
+  "properties": {
+    "username": {
+      "type": "string",
+      "default": "",
+      "description": "Forum username"
+    },
+    "password": {
+      "type": "string",
+      "default": "",
+      "description": "Forum password"
+    },
+    "baseUrl": {
+      "type": "string",
+      "format": "uri",
+      "default": "https://forum.magicmirror.builders/",
+      "description": "Base URL of the forum"
+    },
+    "apiRequestInterval": {
+      "type": "integer",
+      "minimum": 180000,
+      "default": 300000,
+      "description": "API request interval in milliseconds; minimum 3 minutes"
+    },
+    "displayLastApiCall": {
+      "type": "boolean",
+      "default": true,
+      "description": "Display the time of the last API call"
+    },
+    "maxUnreadTopics": {
+      "type": "integer",
+      "minimum": 0,
+      "default": 3,
+      "description": "Maximum number of unread topics to display"
+    },
+    "maxUnreadNotifications": {
+      "type": "integer",
+      "minimum": 0,
+      "default": 3,
+      "description": "Maximum number of unread notifications to display"
+    },
+    "maxUnreadMessages": {
+      "type": "integer",
+      "minimum": 0,
+      "default": 3,
+      "description": "Maximum number of unread messages to display"
+    }
+  }
+}
